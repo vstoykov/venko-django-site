@@ -1,6 +1,6 @@
-from django.core.exceptions import ImproperlyConfigured
-from django.contrib.sites.shortcuts import get_current_site
 from django.conf import settings
+from django.contrib.sites.shortcuts import get_current_site
+from django.core.exceptions import ImproperlyConfigured
 from django.template import Library
 from django.utils.html import format_html
 

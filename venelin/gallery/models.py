@@ -11,7 +11,7 @@ from imagekit.processors import ResizeToFit
 
 
 def upload_picture_to(obj, name):
-    return '/'.join((obj.IMAGES_ROOT, obj.gallery.slug, name))
+    return f'{obj.IMAGES_ROOT}/{obj.gallery.slug}/{name}'
 
 
 class GalleryManager(models.Manager):
@@ -137,7 +137,7 @@ class Picture(models.Model):
             if not self.thumb:
                 return ''
         except OSError as err:
-            warnings.warn(err)
+            warnings.warn(str(err))
             return format_html(
                 '<span class="help help-tooltip" title="{error}">N/A</span>', error=err
             )

@@ -1,6 +1,6 @@
 from django import forms
 from django.contrib.flatpages.models import FlatPage
-from django_prose_editor.fields import ProseEditorFormField, AdminProseEditorWidget
+from django_prose_editor.fields import AdminProseEditorWidget, ProseEditorFormField
 
 from .utils import get_flatpage_template_choices
 

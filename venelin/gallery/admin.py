@@ -54,10 +54,10 @@ class GalleryAdmin(admin.ModelAdmin):
             path(
                 '<int:object_id>/upload/',
                 self.admin_site.admin_view(self.upload_image),
-                name='%s_%s_upload' % info,
+                name='{}_{}_upload'.format(*info),
             ),
         ]
-        urlpatterns.extend(super(GalleryAdmin, self).get_urls())
+        urlpatterns.extend(super().get_urls())
 
         return urlpatterns
 

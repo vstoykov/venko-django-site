@@ -22,14 +22,14 @@ USE_DEBUG_TOOLABR = True
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': os.path.join(DATA_DIR, 'site.db'),  # NOQA
+        'NAME': os.path.join(DATA_DIR, 'site.db'),
     },
 }
 
 SECRET_KEY = 'qi!k%l+n@hs8l8%)t@j2bl6_jj_x2q-g^em=i!6m17(7x1^$9r'
 
 try:
-    from .local import *  # NOQA
+    from .local import *
 except ImportError:
     pass
 
@@ -40,8 +40,8 @@ except ImportError:
 
 
 if USE_DEBUG_TOOLABR:
-    INSTALLED_APPS += ('debug_toolbar',)  # NOQA
-    MIDDLEWARE = ('debug_toolbar.middleware.DebugToolbarMiddleware',) + MIDDLEWARE  # NOQA
+    INSTALLED_APPS += ('debug_toolbar',)
+    MIDDLEWARE = ('debug_toolbar.middleware.DebugToolbarMiddleware',) + MIDDLEWARE
     CACHE_MIDDLEWARE_SECONDS = 0
     DEBUG_TOOLBAR_PATCH_SETTINGS = False
     DEBUG_TOOLBAR_PANELS = [

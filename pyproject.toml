@@ -50,6 +50,10 @@ namespaces = false
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+ignore = ["RUF012"]
 
 [tool.ruff.format]
 quote-style = "preserve"

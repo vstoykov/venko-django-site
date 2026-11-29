@@ -55,7 +55,7 @@ class Category(models.Model):
 
 class EntryManager(models.Manager):
     def get_queryset(self):
-        return super(EntryManager, self).get_queryset().select_related('category')
+        return super().get_queryset().select_related('category')
 
     def get_by_natural_key(self, slug):
         return self.get(slug=slug)
@@ -145,10 +145,7 @@ class Entry(models.Model):
         """
         Identifier used in disqus
         """
-        return '%s-%s' % (
-            self.category.slug,
-            self.slug,
-        )
+        return f'{self.category.slug}-{self.slug}'
 
     def get_seo_description(self):
         return self.seo_description or (

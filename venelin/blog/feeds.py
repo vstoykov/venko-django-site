@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 from django.contrib.syndication.views import Feed
 from django.template.defaultfilters import truncatewords_html
 
@@ -24,7 +23,7 @@ class LatestEntriesFeed(EntriesFeed):
     description = "Последните 10 статии от блога на Венелин Стойков"
 
     def items(self):
-        return super(LatestEntriesFeed, self).items()[:10]
+        return super().items()[:10]
 
 
 latest_entries_feed = LatestEntriesFeed()

@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.contrib.admin.exceptions import NotRegistered
-from django.contrib.flatpages.models import FlatPage
 from django.contrib.flatpages.admin import FlatPageAdmin as OriginalFlatPageAdmin
+from django.contrib.flatpages.models import FlatPage
 
 from .forms import FlatPageForm
 

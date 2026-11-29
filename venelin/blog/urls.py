@@ -1,7 +1,7 @@
 from django.urls import path
 
 from .feeds import latest_entries_feed
-from .views import blog_index, blog_entry
+from .views import blog_entry, blog_index
 
 app_name = 'blog'
 urlpatterns = [

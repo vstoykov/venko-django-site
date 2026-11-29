@@ -1,6 +1,6 @@
 from django.db import models
-from django.utils.html import format_html
 from django.utils.encoding import force_str
+from django.utils.html import format_html
 from django.utils.translation import gettext_lazy as _
 
 
@@ -54,7 +54,7 @@ class Link(models.Model):
         verbose_name_plural = _('links')
 
     def __str__(self):
-        return force_str("{0.title} ({0.url})".format(self))
+        return force_str(f"{self.title} ({self.url})")
 
     def natural_key(self):
         return (self.url,)

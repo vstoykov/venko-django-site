@@ -1,7 +1,7 @@
-from django.core.cache import caches
-from django.dispatch import receiver
-from django.db.models.signals import post_save, m2m_changed, post_delete
 from django.contrib.flatpages.models import FlatPage
+from django.core.cache import caches
+from django.db.models.signals import m2m_changed, post_delete, post_save
+from django.dispatch import receiver
 
 from .blog.models import Entry
 from .gallery.models import Picture

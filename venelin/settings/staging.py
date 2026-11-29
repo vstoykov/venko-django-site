@@ -1,5 +1,6 @@
 import os
-from .production import *  # NOQA
+
+from .production import *
 
 DEBUG = os.getenv("DEBUG") in ("true", "True", "1")
 SUPPORT_HTTPS = os.getenv('SUPPORT_HTTPS', 'True') in ('true', 'True', '1')

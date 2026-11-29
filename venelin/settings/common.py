@@ -1,7 +1,7 @@
 # Django settings for doommaster project.
-import re
 import os
 import posixpath
+import re
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
 DATA_DIR = os.getenv('DJANGO_DATA_DIR') or os.path.join(BASE_DIR, 'data')

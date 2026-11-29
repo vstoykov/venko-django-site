@@ -5,10 +5,10 @@ from django.conf import settings
 from django.core.serializers.json import DjangoJSONEncoder
 from django.http import Http404, HttpResponse, HttpResponseBadRequest, HttpResponseNotAllowed
 
-JSON_CONTENT_TYPE = 'application/json; charset=%s' % (settings.DEFAULT_CHARSET,)
+JSON_CONTENT_TYPE = f'application/json; charset={settings.DEFAULT_CHARSET}'
 
 
-class JSONResponseMixin(object):
+class JSONResponseMixin:
     """
     Response that will return JSON serialized value of the content.
 

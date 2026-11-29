@@ -1,7 +1,9 @@
 import os
 import warnings
-from .common import *  # NOQA
+
 from django.core.management.utils import get_random_secret_key
+
+from .common import *
 
 DEBUG = False
 
@@ -54,7 +56,7 @@ URLIZE_ASSUME_HTTPS = True
 SECURE_HSTS_SECONDS = 60 * 24 * 7
 
 try:
-    from .local import *  # NOQA
+    from .local import *
 except ImportError:
     pass
 
@@ -67,12 +69,12 @@ if not SECRET_KEY:
 
 # If runing during docker build we can skip the warnings about missing GOOGLE keys
 if SECRET_KEY != 'management':
-    if not SOCIAL_AUTH_GOOGLE_OAUTH2_KEY:  # NOQA
+    if not SOCIAL_AUTH_GOOGLE_OAUTH2_KEY:
         warnings.warn(
             "GOOGLE_OAUTH2_KEY is not defined in environment! Login with Google disabled."
         )
 
-    if not SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET:  # NOQA
+    if not SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET:
         warnings.warn(
             "GOOGLE_OAUTH2_SECRET is not defined in environment! Login with Google disabled."
         )

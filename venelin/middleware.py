@@ -1,9 +1,9 @@
-from django.core.exceptions import MiddlewareNotUsed
-from django.utils.deprecation import MiddlewareMixin
-from django.utils.encoding import force_bytes, force_str, DjangoUnicodeDecodeError
-from django.utils.html import strip_spaces_between_tags as minify_html
 from django.conf import settings
+from django.core.exceptions import MiddlewareNotUsed
 from django.db import connection
+from django.utils.deprecation import MiddlewareMixin
+from django.utils.encoding import DjangoUnicodeDecodeError, force_bytes, force_str
+from django.utils.html import strip_spaces_between_tags as minify_html
 
 
 class SQLPrintingMiddleware(MiddlewareMixin):
@@ -28,17 +28,16 @@ class SQLPrintingMiddleware(MiddlewareMixin):
 
         indentation = 2
         print(
-            "\n\n%s\033[1;35m[SQL Queries for]\033[1;34m %s\033[0m\n"
-            % (" " * indentation, request.path_info)
+            f"\n\n{' ' * indentation}\033[1;35m[SQL Queries for]\033[1;34m {request.path_info}\033[0m\n"
         )
         total_time = 0.0
         for query in connection.queries:
             nice_sql = query['sql'].replace('"', '').replace(',', ', ')
-            sql = "\033[1;31m[%s]\033[0m %s" % (query['time'], nice_sql)
+            sql = f"\033[1;31m[{query['time']}]\033[0m {nice_sql}"
             total_time += float(query['time'])
-            print("%s%s\n" % (" " * indentation, sql))
+            print(f"{' ' * indentation}{sql}\n")
         replace_tuple = (" " * indentation, str(total_time))
-        print("%s\033[1;32m[TOTAL TIME: %s seconds]\033[0m" % replace_tuple)
+        print("{}\033[1;32m[TOTAL TIME: {} seconds]\033[0m".format(*replace_tuple))
         return response
 
 

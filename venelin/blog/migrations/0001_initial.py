@@ -1,5 +1,4 @@
-# -*- coding: utf-8 -*-
-from django.db import models, migrations
+from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
@@ -45,6 +44,6 @@ class Migration(migrations.Migration):
         ),
         migrations.AlterUniqueTogether(
             name='entry',
-            unique_together=set([('category', 'slug')]),
+            unique_together={('category', 'slug')},
         ),
     ]

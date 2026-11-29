@@ -13,7 +13,7 @@ def get_flatpage_templates():
     )
 
     return sorted(
-        set(tmp for path in flatpages_dirs for tmp in os.listdir(path) if tmp.endswith('.html'))
+        {tmp for path in flatpages_dirs for tmp in os.listdir(path) if tmp.endswith('.html')}
     )
 
 
@@ -26,5 +26,4 @@ def get_flatpage_template_choices():
 
 def get_template_dirs():
     for backend in settings.TEMPLATES:
-        for path in backend.get('DIRS', []):
-            yield path
+        yield from backend.get('DIRS', [])

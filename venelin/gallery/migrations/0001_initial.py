@@ -1,7 +1,7 @@
-# -*- coding: utf-8 -*-
-from django.db import models, migrations
-import venelin.gallery.models
 import imagekit.models.fields
+from django.db import migrations, models
+
+import venelin.gallery.models
 
 
 class Migration(migrations.Migration):

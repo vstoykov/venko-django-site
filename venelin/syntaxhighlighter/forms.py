@@ -1,10 +1,8 @@
 from django import forms
 from django.utils.safestring import mark_safe
-
 from pygments import highlight
-from pygments.lexers import get_lexer_by_name
-from pygments.lexers import get_all_lexers
 from pygments.formatters import HtmlFormatter
+from pygments.lexers import get_all_lexers, get_lexer_by_name
 
 LANGUAGE_CHOICES = (
     ('python', 'Pyton'),

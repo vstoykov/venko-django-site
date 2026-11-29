@@ -133,7 +133,7 @@ class GalleryApiTestCase(TestCase):
 
     def assertStartsWith(self, text, prefix, msg=None):
         if msg is None:
-            msg = "'{text}' does not starts with '{prefix}'".format(text=text, prefix=prefix)
+            msg = f"'{text}' does not starts with '{prefix}'"
         self.assertTrue(text.startswith(prefix), msg)
 
     def test_ajax_list_galleries(self):

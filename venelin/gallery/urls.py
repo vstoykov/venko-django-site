@@ -1,6 +1,6 @@
 from django.urls import path
 
-from .views import galleries, gallery, galleries_json, gallery_json
+from .views import galleries, galleries_json, gallery, gallery_json
 
 app_name = 'gallery'
 urlpatterns = [

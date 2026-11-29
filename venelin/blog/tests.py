@@ -2,10 +2,10 @@ from datetime import timedelta
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase
-from django.utils import timezone
 from django.urls import reverse
+from django.utils import timezone
 
-from venelin.blog.models import Entry, Category
+from venelin.blog.models import Category, Entry
 
 
 class BlogTestCase(TestCase):

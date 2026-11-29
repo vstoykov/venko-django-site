@@ -1,13 +1,8 @@
+from django.contrib.flatpages.sitemaps import FlatPageSitemap
 from django.contrib.sitemaps import GenericSitemap
 
-try:
-    from django.contrib.flatpages.sitemaps import FlatPageSitemap
-except ImportError:
-    from django.contrib.sitemaps import FlatPageSitemap
-
-from .blog.models import Entry, Category
+from .blog.models import Category, Entry
 from .gallery.models import Gallery
-
 
 sitemaps = {
     'flatpages': FlatPageSitemap,
