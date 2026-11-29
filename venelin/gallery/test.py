@@ -192,3 +192,12 @@ class GalleryApiTestCase(TestCase):
                 ],
             },
         )
+
+    def test_ajax_method_not_allowed(self):
+        for url in (
+            reverse('gallery:index.json'),
+            reverse('gallery:gallery.json', args=['active-gallery']),
+        ):
+            response = self.client.post(url)
+            self.assertEqual(response.status_code, 405)
+            self.assertEqual(response.json()['errors'][0]['code'], 'NOT ALLOWED')
