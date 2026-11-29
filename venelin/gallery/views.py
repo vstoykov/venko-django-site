@@ -1,7 +1,8 @@
 from django.shortcuts import get_object_or_404, render
 from django.views.decorators.http import require_safe
 
-from .ajax import json_view
+from venelin.api import json_view
+
 from .models import Gallery
 
 
