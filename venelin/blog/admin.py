@@ -1,6 +1,7 @@
 from django.contrib import admin
 from django.utils.html import format_html
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import ngettext
 
 from .forms import EntryAdminForm
 from .models import Category, Entry
@@ -39,13 +40,29 @@ class EntryAdmin(admin.ModelAdmin):
 
     def publish_selected(self, request, queryset):
         count = queryset.filter(is_published=False).update(is_published=True)
-        self.message_user(request, '%s entries was successfully published' % count)
+        self.message_user(
+            request,
+            ngettext(
+                '%d entry was successfully published.',
+                '%d entries were successfully published.',
+                count,
+            )
+            % count,
+        )
 
     publish_selected.short_description = _('Publish selected entries')
 
     def unpublish_selected(self, request, queryset):
         count = queryset.filter(is_published=True).update(is_published=False)
-        self.message_user(request, '%s entries was successfully unpublished' % count)
+        self.message_user(
+            request,
+            ngettext(
+                '%d entry was successfully unpublished.',
+                '%d entries were successfully unpublished.',
+                count,
+            )
+            % count,
+        )
 
     unpublish_selected.short_description = _('Unpublish selected entries')
 

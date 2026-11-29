@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-04-02 23:13+0300\n"
-"PO-Revision-Date: 2014-09-25 00:40+0200\n"
+"POT-Creation-Date: 2026-11-29 22:03+0200\n"
+"PO-Revision-Date: 2026-11-29 22:04+0200\n"
 "Last-Translator: Venelin Stoykov <v.k.stoykov@gmail.com>\n"
 "Language-Team: BG <vkstoykov@gmail.com>\n"
 "Language: BG\n"
@@ -20,141 +20,184 @@ msgstr ""
 "X-Language: bg_BG\n"
 "X-Source-Language: en\n"
 
-#: blog/admin.py:31 blog/models.py:34 blog/models.py:72 gallery/models.py:32
+#: venelin/blog/admin.py:33 venelin/blog/models.py:37 venelin/blog/models.py:77
+#: venelin/gallery/models.py:33
 msgid "slug"
 msgstr "слъг"
 
-#: blog/admin.py:36 blog/models.py:40 blog/models.py:70 links/models.py:23
-#: links/models.py:43
+#: venelin/blog/admin.py:39 venelin/blog/models.py:43 venelin/blog/models.py:74
+#: venelin/links/models.py:23 venelin/links/models.py:44
 msgid "category"
 msgstr "категория"
 
-#: blog/admin.py:41
+#: venelin/blog/admin.py:46
+#, python-format
+msgid "%d entry was successfully published."
+msgid_plural "%d entries were successfully published."
+msgstr[0] "%d статия беше успешно публикувана."
+msgstr[1] "%d статии бяха успешно публикувани."
+
+#: venelin/blog/admin.py:53
 msgid "Publish selected entries"
 msgstr "Публикуване на избраните статии"
 
-#: blog/admin.py:46
+#: venelin/blog/admin.py:60
+#, python-format
+msgid "%d entry was successfully unpublished."
+msgid_plural "%d entries were successfully unpublished."
+msgstr[0] "%d статия беше успешно отпубликувана."
+msgstr[1] "%d статии бяха успешно отпубликувани."
+
+#: venelin/blog/admin.py:67
 msgid "Unpublish selected entries"
 msgstr "Отмяна на публикуването на избраните статии"
 
-#: blog/apps.py:7
+#: venelin/blog/apps.py:7
 msgid "Blog"
 msgstr "Блог"
 
-#: blog/models.py:33 blog/models.py:71 gallery/models.py:31
-#: gallery/models.py:78 links/models.py:17 links/models.py:44
+#: venelin/blog/models.py:36 venelin/blog/models.py:76
+#: venelin/gallery/models.py:32 venelin/gallery/models.py:83
+#: venelin/links/models.py:17 venelin/links/models.py:46
 msgid "title"
 msgstr "заглавие"
 
-#: blog/models.py:41 links/models.py:24
+#: venelin/blog/models.py:44 venelin/links/models.py:24
 msgid "categories"
 msgstr "категории"
 
-#: blog/models.py:73
+#: venelin/blog/models.py:79
 msgid "content"
 msgstr "съдържание"
 
-#: blog/models.py:75
+#: venelin/blog/models.py:115
 msgid "keywords"
 msgstr "ключови думи"
 
-#: blog/models.py:76
+#: venelin/blog/models.py:116
 msgid "description"
 msgstr "описание"
 
-#: blog/models.py:78 gallery/models.py:34
+#: venelin/blog/models.py:118 venelin/gallery/models.py:35
 msgid "created at"
 msgstr "създадено на"
 
-#: blog/models.py:79 gallery/models.py:35 gallery/models.py:85
+#: venelin/blog/models.py:119 venelin/gallery/models.py:36
+#: venelin/gallery/models.py:107
 msgid "modified at"
 msgstr "променено на"
 
-#: blog/models.py:80
+#: venelin/blog/models.py:120
 msgid "is published"
 msgstr "публикувано"
 
-#: blog/models.py:87
+#: venelin/blog/models.py:130
 msgid "entry"
 msgstr "статия"
 
-#: blog/models.py:88
+#: venelin/blog/models.py:131
 msgid "entries"
 msgstr "статии"
 
-#: gallery/admin.py:68
+#: venelin/gallery/admin.py:70
 #, python-format
 msgid "%(name)s object with primary key %(key)r does not exist."
-msgstr ""
+msgstr "Обект %(name)s с първичен ключ %(key)r не съществува."
 
-#: gallery/admin.py:80
+#: venelin/gallery/admin.py:84
 #, python-format
 msgid "Added %(name)s \"%(object)s\"."
-msgstr ""
+msgstr "Добавен %(name)s \"%(object)s\"."
 
-#: gallery/apps.py:7
+#: venelin/gallery/apps.py:7
 msgid "Gallery"
 msgstr "Галерия"
 
-#: gallery/models.py:41 gallery/models.py:77
+#: venelin/gallery/models.py:42 venelin/gallery/models.py:80
 msgid "gallery"
 msgstr "галерия"
 
-#: gallery/models.py:42
+#: venelin/gallery/models.py:43
 msgid "galleries"
 msgstr "галерии"
 
-#: gallery/models.py:78
+#: venelin/gallery/models.py:83
 msgid "Title of the picture"
 msgstr "Заглавие на снимката"
 
-#: gallery/models.py:79
+#: venelin/gallery/models.py:86
 msgid "image"
 msgstr "изображение"
 
-#: gallery/models.py:82
+#: venelin/gallery/models.py:101
 msgid "is album logo"
 msgstr "е лого на албума"
 
-#: gallery/models.py:82
+#: venelin/gallery/models.py:103
 msgid "If this is checked this picture will be the album logo"
 msgstr "Ако е избрано тази снимка ще бъде лого на албума"
 
-#: gallery/models.py:84
+#: venelin/gallery/models.py:106
 msgid "uploaded at"
 msgstr "качено на"
 
-#: gallery/models.py:91
+#: venelin/gallery/models.py:113
 msgid "picture"
 msgstr "снимка"
 
-#: gallery/models.py:92
+#: venelin/gallery/models.py:114
 msgid "pictures"
 msgstr "снимки"
 
-#: gallery/models.py:117
+#: venelin/gallery/models.py:153
 msgid "preview"
 msgstr "превю"
 
-#: links/apps.py:7
+#: venelin/links/apps.py:7
 msgid "Links"
 msgstr "Връзки"
 
-#: links/models.py:45
+#: venelin/links/models.py:47
 msgid "URL"
 msgstr "URL"
 
-#: links/models.py:51
+#: venelin/links/models.py:53
 msgid "link"
 msgstr "връзка"
 
-#: links/models.py:52
+#: venelin/links/models.py:54
 msgid "links"
 msgstr "връзки"
 
-#: templates/admin/base_site.html:4 templates/admin/base_site.html:13
+#: venelin/templates/admin/base_site.html:4
+#: venelin/templates/admin/base_site.html:13
 msgid "Administration"
+msgstr "Администрация"
+
+#: venelin/templates/admin/login.html:7
+msgid "Please correct the error below."
+msgstr "Моля, коригирайте грешката по-долу."
+
+#: venelin/templates/admin/login.html:7
+msgid "Please correct the errors below."
+msgstr "Моля, коригирайте грешките по-долу."
+
+#: venelin/templates/admin/login.html:23
+#, python-format
+msgid ""
+"You are authenticated as %(username)s, but are not authorized to access this "
+"page. Would you like to login to a different account?"
 msgstr ""
+"Вие сте удостоверени като %(username)s, но нямате право на достъп до тази "
+"страница. Желаете ли да влезете с друг акаунт?"
+
+#: venelin/templates/admin/login.html:33 venelin/templates/admin/login.html:54
+msgid "Log in"
+msgstr "Вход"
+
+#: venelin/templates/admin/login.html:50
+msgid "Forgotten your password or username?"
+msgstr "Забравена парола или потребителско име?"
 
 #~ msgid "Go"
 #~ msgstr "Действай"
