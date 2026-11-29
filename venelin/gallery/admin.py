@@ -6,7 +6,8 @@ from django.utils.encoding import force_str
 from django.utils.translation import gettext_lazy as _
 from django.views.decorators.http import require_POST
 
-from .ajax import JSONResponse, JSONResponseBadRequest
+from venelin.api import JSONResponse, JSONResponseBadRequest
+
 from .forms import UploadPictureForm
 from .models import Gallery, Picture
 
