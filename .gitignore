@@ -32,3 +32,4 @@ site.db
 /build
 /dist
 /wsgi
+/skills/system
