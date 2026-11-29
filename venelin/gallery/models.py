@@ -1,7 +1,7 @@
 import warnings
 
-from django.conf import settings
 from django.db import models
+from django.templatetags.static import static
 from django.urls import reverse
 from django.utils.encoding import force_str
 from django.utils.html import format_html
@@ -55,7 +55,7 @@ class Gallery(models.Model):
         try:
             return self.pictures.order_by('-is_album_logo', '-modified')[0].thumb.url
         except IndexError:
-            return '%simg/gallery-folder.png' % settings.STATIC_URL
+            return static('img/gallery-folder.png')
 
 
 class PictureManager(models.Manager):
