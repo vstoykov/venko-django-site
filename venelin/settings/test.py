@@ -7,6 +7,8 @@ pytest; CI has no local.py and already used FileSystemStorage.
 """
 from .dev import *
 
+CACHE_MIDDLEWARE_SECONDS = 0
+
 STORAGES = {
     'default': {
         'BACKEND': 'django.core.files.storage.FileSystemStorage',
